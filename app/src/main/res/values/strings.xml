@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">VitaScan</string>
+    <string name="brand_subtitle">MONITOR DIAGNOSTIK HOLISTIK</string>
+
+    <!-- Splash QRMA 999 -->
+    <string name="splash_title">QUANTUM RESONANSI ANALYZER</string>
+    <string name="splash_code">QRMA 999</string>
+    <string name="splash_subtitle">SISTEM PEMINDAIAN BIO-RESONANSI &amp; MONITOR HOLISTIK</string>
+    <string name="splash_skip">Lewati</string>
+
+    <!-- Navigation -->
+    <string name="nav_patient">Data Pasien</string>
+    <string name="nav_pindai">Pindai</string>
+    <string name="nav_hasil">Hasil</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="patient_title">Data Pasien</string>
+    <string name="pindai_title">Pindai</string>
+    <string name="hasil_title">Hasil Pemeriksaan</string>
+
+    <!-- Status & Badges -->
+    <string name="badge_simulation_mode">SIMULASI MEDIS</string>
+    <string name="status_standby">SIAGA</string>
+    <string name="status_scanning">MEMINDAI</string>
+    <string name="status_complete">SELESAI</string>
+    <string name="status_paused">DIJEDA</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_borderline">Sedang</string>
+    <string name="status_high">Perlu Perhatian</string>
+    <string name="status_optimal">Optimal</string>
+
+    <!-- Primary Actions -->
+    <string name="action_start_scan">Mulai Pemindaian Holistik</string>
+    <string name="action_stop_scan">Hentikan Pemindaian</string>
+    <string name="action_rescan">Pindai Ulang</string>
+    <string name="action_scan_organs">Pindai 12 Organ</string>
+    <string name="action_manual_input">Input Hasil Lab</string>
+    <string name="action_save_session">Simpan Sesi</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_apply">Terapkan Data</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_pause">Jeda Gelombang</string>
+    <string name="action_resume">Lanjutkan</string>
+
+    <!-- Waveforms -->
+    <string name="wave_ecg_title">Detak Jantung (EKG Lead II)</string>
+    <string name="wave_spo2_title">Oksigen Darah (SpO2 / PPG)</string>
+    <string name="wave_bp_title">Tekanan Darah (Gelombang ABP)</string>
+    <string name="unit_bpm">BPM</string>
+    <string name="unit_spo2">%</string>
+    <string name="unit_mmhg">mmHg</string>
+    <string name="unit_mgdl">mg/dL</string>
+    <string name="unit_ms">ms</string>
+
+    <!-- Metabolic -->
+    <string name="metabolic_title">Panel Metabolik Darah</string>
+    <string name="metric_uric_acid">Asam Urat</string>
+    <string name="metric_cholesterol">Kolesterol Total</string>
+    <string name="metric_blood_sugar">Gula Darah</string>
+    <string name="metric_ldl">LDL (Jahat)</string>
+    <string name="metric_hdl">HDL (Baik)</string>
+    <string name="metric_triglycerides">Trigliserida</string>
+    <string name="metric_hba1c">Est. HbA1c</string>
+
+    <!-- Organs -->
+    <string name="organs_title">Pemindaian 12 Organ Tubuh</string>
+    <string name="organs_subtitle">Visualisasi resonansi anatomi &amp; korelasi biomarker</string>
+
+    <!-- History -->
+    <string name="history_title">Riwayat Pemeriksaan</string>
+    <string name="history_empty_title">Belum Ada Catatan Sesi</string>
+    <string name="history_empty_desc">Mulai pemindaian holistik atau masukkan hasil pemeriksaan lab Anda untuk memantau tren kesehatan dari waktu ke waktu.</string>
+
+    <!-- Simulation disclaimer -->
+    <string name="disclaimer_title">Informasi Mode Simulasi Medis</string>
+    <string name="disclaimer_body">Smartphone standar tidak memiliki sensor invasif untuk mengukur asam urat, kolesterol, gula darah, atau memindai 12 organ internal secara langsung. Gelombang dan angka dalam mode simulasi ini bersifat visualisasi edukatif. Anda juga dapat menekan tombol \"Input Hasil Lab\" untuk memasukkan angka pemeriksaan medis asli Anda.</string>
+</resources>

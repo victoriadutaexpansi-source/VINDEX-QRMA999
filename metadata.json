@@ -1,0 +1,6 @@
+{
+  "name": "VitaScan",
+  "description": "Aplikasi pemindaian kesehatan holistik dengan gelombang EKG, SpO2, tekanan darah, panel metabolik, dan pemindaian 12 organ tubuh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

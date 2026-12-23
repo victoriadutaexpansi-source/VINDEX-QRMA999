@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- QRMA 999 USB HID Device: VID 0x5608 (22024), PID 0x0808 (2056) -->
+    <usb-device vendor-id="22024" product-id="2056" />
+</resources>
